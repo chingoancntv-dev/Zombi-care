@@ -1,6 +1,6 @@
 // ============== CẤU HÌNH ==============
 // 🔴 THAY LINK NÀY BẰNG LINK LINK4M CỦA BẠN 🔴
-const MY_LINK4M = "https://link4m.net/your-link-here";
+const MY_LINK4M = "https://link4m.co/st?api=6aa799491ced340acd2ee9cc&url=yourdestinationlink.com";
 const SECRET_CODE = "GUNDAM2026";
 
 // ============== DỮ LIỆU NGƯỜI CHƠI ==============
