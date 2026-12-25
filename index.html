@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🧟 Zombie Shooter Mobile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- MÀN HÌNH CHÍNH -->
+    <div id="menu" class="screen active">
+        <h1>🧟 ZOMBIE<br>SHOOTER</h1>
+        <div class="coin-display">💰 <span id="menu-coins">0</span> Xu</div>
+        <button class="btn-play" onclick="startGame()">🎮 CHƠI NGAY</button>
+        <button class="btn-shop" onclick="showShop()">🛒 CỬA HÀNG</button>
+        <button class="btn-link" onclick="showLinkReward()">🎁 NHẬN SÚNG XỊN</button>
+        <p class="small">Zombie = 20 xu | Boss = 20.000 xu</p>
+    </div>
+
+    <!-- MÀN HÌNH GAME -->
+    <div id="game" class="screen">
+        <div class="hud">
+            <div>💰 <span id="coins">0</span></div>
+            <div>❤️ <span id="hp">100</span></div>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div class="controls">
+            <button class="ctrl-btn" id="btn-left">◀️</button>
+            <button class="ctrl-btn ctrl-shoot" id="btn-shoot">🔫 BẮN</button>
+            <button class="ctrl-btn" id="btn-right">▶️</button>
+        </div>
+        <button class="btn-back" onclick="backToMenu()">⏸️ Tạm dừng</button>
+    </div>
+
+    <!-- MÀN HÌNH CỬA HÀNG -->
+    <div id="shop" class="screen">
+        <h2>🛒 CỬA HÀNG</h2>
+        <div class="coin-display">💰 <span id="shop-coins">0</span> Xu</div>
+        <div id="shop-items"></div>
+        <button class="btn-back" onclick="backToMenu()">⬅️ Quay lại</button>
+    </div>
+
+    <!-- MÀN HÌNH VƯỢT LINK -->
+    <div id="link-reward" class="screen">
+        <h2>🎁 SÚNG THẦN CÔNG</h2>
+        <p class="desc">Xem quảng cáo 15s để nhận<br><b>Súng Thần Công</b> (Dame x5)</p>
+        <button class="btn-link-big" onclick="goToLink()">👉 XEM QUẢNG CÁO</button>
+        <input type="text" id="reward-code" placeholder="Nhập mã code...">
+        <button class="btn-verify" onclick="verifyCode()">✅ XÁC NHẬN</button>
+        <p id="link-msg" class="msg"></p>
+        <button class="btn-back" onclick="backToMenu()">⬅️ Quay lại</button>
+    </div>
+
+    <!-- MÀN HÌNH GAME OVER -->
+    <div id="gameover" class="screen">
+        <h2>💀 BẠN ĐÃ CHẾT!</h2>
+        <div class="coin-display">💰 +<span id="earned-coins">0</span> Xu</div>
+        <button class="btn-play" onclick="startGame()">🔄 Chơi lại</button>
+        <button class="btn-back" onclick="backToMenu()">🏠 Về menu</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
